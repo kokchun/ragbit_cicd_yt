@@ -4,4 +4,4 @@ repos:
     hooks:
       - id: ruff # linting
         args: [--fix, --exit-non-zero-on-fix]
-      - id: ruff-format # formatting (optional, remove if you don't use ruff format)
+      - id: ruff-check # formatting (optional, remove if you don't use ruff format)
