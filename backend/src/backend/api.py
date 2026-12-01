@@ -13,7 +13,7 @@ logfire.instrument_fastapi(app)
 
 @app.get("/test")
 async def test():
-    return {"test": "hello"}
+    return {"test": "hello theeeere"}
 
 
 @app.post("/rag/query")
